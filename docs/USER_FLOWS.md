@@ -56,4 +56,4 @@ Hitung Tenggat (#tenggat) → tanggal diterima → 30 atau 20 hari kerja
 
 - Layar lebar (≥ 768 px): menu di bawah kepala halaman.
 - HP (< 768 px): menu di bagian bawah layar: Cek Status, PROVE IT, Pengecualian, Tenggat, Lapor.
-- Kepala halaman: Beranda (s.id/widodomaruf), Panduan (buku panduan PDF), ganti tema.
+- Kepala halaman: Panduan (buku panduan PDF), pasang aplikasi, ganti tema.

@@ -6,7 +6,7 @@ GratiCek membantu pengguna menjawab satu pertanyaan saat menerima pemberian: **h
 
 > GratiCek adalah alat bantu edukasi mandiri, bukan layanan resmi KPK. Bila ragu, laporkan melalui GOL KPK (gol.kpk.go.id) atau Unit Pengendali Gratifikasi (UPG) instansi.
 
-Dikembangkan oleh **Muhammad Widodo Ma'ruf** (Penyuluh Antikorupsi Utama, PAK.915.3.00005 2024) sebagai bagian dari gerakan Forum Paksiapi Dana Rakca.
+GratiCek adalah inovasi **Paksiapi Dana Rakca**. Admin: Muhammad Widodo Ma'ruf.
 
 Buku panduan penggunaan (PDF): [Google Drive](https://drive.google.com/drive/folders/1rAWgVEES0AaMG82MINxaFE2T2F58aTk_)
 
@@ -51,7 +51,7 @@ Daftar 16 penerimaan yang dikecualikan dari kewajiban lapor (Pasal 2 ayat 3 huru
 - Mode terang dan gelap.
 - Bisa dipasang sebagai aplikasi di HP (tombol **Pasang Aplikasi** muncul pada peramban yang mendukung).
 - Logo PERPAKSINAS dan Paksiapi Dana Rakca di bagian atas menaut ke akun Instagram masing-masing.
-- Tombol **Beranda** di kepala halaman membuka s.id/widodomaruf (kumpulan aplikasi pengembang), dan tombol **Panduan** membuka buku panduan PDF.
+- Tombol **Panduan** di kepala halaman membuka buku panduan PDF.
 - Kartu **Arnitas (Arena Integritas)** di bagian bawah setiap halaman, untuk fasilitator yang ingin mengadakan kuis live dan mini game antikorupsi: [arnitas.vercel.app](https://arnitas.vercel.app).
 
 ## Privasi
@@ -151,8 +151,8 @@ Jalankan setiap kali `SIT`, batas nilai, atau `DEFAULT_HOL` diubah. Hasil yang b
 
 ## Saran dan masukan
 
-- Email: hi.widodomaruf@gmail.com
-- Instagram: [@widodomaruf](https://www.instagram.com/widodomaruf/)
+- Email: pak.danarakca@gmail.com
+- Instagram: [@paksiapi.danarakca](https://www.instagram.com/paksiapi.danarakca/)
 
 ## Lisensi
 
