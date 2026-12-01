@@ -247,20 +247,20 @@ footer a:hover{text-decoration:underline}
 .ver-badge{font-size:.75rem;font-weight:600;color:var(--muted)}
 
 .bottomnav{display:none}
-.bottomnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 4px;color:var(--head-muted);text-decoration:none;font-size:.75rem;font-weight:600;position:relative}
+.bottomnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 4px;color:var(--head-muted);text-decoration:none;font-size:.6875rem;font-weight:600;white-space:nowrap;position:relative}
 .bottomnav a svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bottomnav a[aria-current="page"]{color:var(--head-fg)}
 .bottomnav a[aria-current="page"] svg{stroke:var(--accent)}
 @media (max-width:767.98px){
   nav.tabs{display:none}
-  .bottomnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--head-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line)}
-  footer{padding-bottom:96px}
+  .bottomnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;background:var(--head-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:4px 0}
+  footer{padding-bottom:112px}
   /* Label teks disembunyikan: tombol jadi ikon persegi 44 px dengan tooltip */
   .icon-btn span{display:none}
   .icon-btn{width:44px;height:44px;padding:0}
   .icon-btn[data-tip]:hover::after,.icon-btn[data-tip]:focus-visible::after{display:block}
   /* Baris aksi wizard menempel di atas menu bawah */
-  .sticky-actions{bottom:64px}
+  .sticky-actions{bottom:76px}
 }
 
 /* ==================== PRINT STYLESHEET (FORMULIR RESMI KPK) ==================== */
