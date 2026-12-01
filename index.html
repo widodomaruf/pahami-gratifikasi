@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GratiCek: Panduan & Formulir Pelaporan Gratifikasi</title>
 <meta name="description" content="Panduan praktis bagi ASN dan pelayan publik untuk mengecek gratifikasi serta mengisi formulir laporan gratifikasi siap cetak ke PDF sesuai Perkom KPK 2/2019 jo. Perkom KPK 1/2026.">
-<meta name="theme-color" content="#141414" id="meta-theme">
+<meta name="theme-color" content="#f5f5f7" id="meta-theme">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="GratiCek: Cek & Buat Formulir Laporan Gratifikasi">
@@ -16,28 +16,27 @@
 <link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
 <style>
 :root{
-  --bg:#f5f5f5; --surface:#ffffff; --ink:#1a1a1a; --muted:#5e5e5e; --line:#e2e2e2;
+  --bg:#f5f5f7; --surface:#ffffff; --ink:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7;
   --accent:#d71920; --accent-soft:#fdeaea; --accent-fill:#d71920; --accent-fill-hover:#b31217; --on-accent:#ffffff; --focus:#d71920;
-  --head-bg:#141414; --head-fg:#ffffff; --head-muted:#b8b8b8;
+  --head-bg:rgba(255,255,255,.72); --head-fg:#1d1d1f; --head-muted:#6e6e73; --solid:#1d1d1f; --solid-fg:#ffffff;
   --tap-bg:#fff4f4; --tap-bg-hover:#fde4e5; --tap-line:#f0c2c4; --soft-ico:#efefef;
   --tolak:#a3161b; --tolak-soft:#fbe6e6;
   --lapor:#a15c00; --lapor-soft:#fdf0dc;
   --aman:#1d7a3a; --aman-soft:#e3f3e7;
-  --f-display:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-body:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
+  --f-body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#111111; --surface:#1b1b1b; --ink:#ededed; --muted:#a3a3a3; --line:#676767;
-  --accent:#ff4b52; --accent-soft:#3a1517; --accent-fill:#c8161d; --accent-fill-hover:#a91219; --on-accent:#ffffff; --focus:#ff8a8f; --head-bg:#000000; --head-fg:#ffffff; --head-muted:#9a9a9a; --tap-bg:#241718; --tap-bg-hover:#301b1d; --tap-line:#b53a40; --soft-ico:#262626;
+  --bg:#000000; --surface:#1c1c1e; --ink:#f5f5f7; --muted:#98989d; --line:#676767;
+  --accent:#ff4b52; --accent-soft:#3a1517; --accent-fill:#c8161d; --accent-fill-hover:#a91219; --on-accent:#ffffff; --focus:#ff8a8f; --head-bg:rgba(0,0,0,.72); --head-fg:#f5f5f7; --head-muted:#98989d; --solid:#f5f5f7; --solid-fg:#1d1d1f; --tap-bg:#241718; --tap-bg-hover:#301b1d; --tap-line:#b53a40; --soft-ico:#262626;
   --tolak:#ff8a80; --tolak-soft:#3a1d1b; --lapor:#ffbf5e; --lapor-soft:#3a2a12;
   --aman:#7ad693; --aman-soft:#173323; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#111111; --surface:#1b1b1b; --ink:#ededed; --muted:#a3a3a3; --line:#676767;
-  --accent:#ff4b52; --accent-soft:#3a1517; --accent-fill:#c8161d; --accent-fill-hover:#a91219; --on-accent:#ffffff; --focus:#ff8a8f; --head-bg:#000000; --head-fg:#ffffff; --head-muted:#9a9a9a; --tap-bg:#241718; --tap-bg-hover:#301b1d; --tap-line:#b53a40; --soft-ico:#262626;
+  --bg:#000000; --surface:#1c1c1e; --ink:#f5f5f7; --muted:#98989d; --line:#676767;
+  --accent:#ff4b52; --accent-soft:#3a1517; --accent-fill:#c8161d; --accent-fill-hover:#a91219; --on-accent:#ffffff; --focus:#ff8a8f; --head-bg:rgba(0,0,0,.72); --head-fg:#f5f5f7; --head-muted:#98989d; --solid:#f5f5f7; --solid-fg:#1d1d1f; --tap-bg:#241718; --tap-bg-hover:#301b1d; --tap-line:#b53a40; --soft-ico:#262626;
   --tolak:#ff8a80; --tolak-soft:#3a1d1b; --lapor:#ffbf5e; --lapor-soft:#3a2a12;
   --aman:#7ad693; --aman-soft:#173323; color-scheme:dark}
 *{box-sizing:border-box}
@@ -57,7 +56,7 @@ html.lenis,html.lenis body{height:auto}
 .lenis.lenis-stopped{overflow:clip}
 
 /* Header & Logo Konsep 1 (Perisai Integritas) */
-header.top{background:var(--head-bg);border-bottom:3px solid var(--accent);position:sticky;top:0;z-index:15}
+header.top{background:var(--head-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:15}
 .brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px 4px}
 .brandleft{display:flex;align-items:center;gap:12px}
 .logo-mark{width:40px;height:40px;border-radius:10px;background:#ffffff;display:grid;place-items:center;flex-shrink:0;border:1px solid rgba(255,255,255,.12)}
@@ -66,7 +65,7 @@ header.top{background:var(--head-bg);border-bottom:3px solid var(--accent);posit
 .brand span{color:var(--accent)}
 .reg{font-size:.75rem;color:var(--head-muted);margin-top:4px}
 .head-actions{display:flex;align-items:center;gap:8px}
-.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;min-width:44px;padding:8px 12px;border-radius:8px;border:1px solid #333;background:#222;color:#fff;font:inherit;font-size:.875rem;font-weight:600;cursor:pointer}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;min-width:44px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer}
 /* Tooltip untuk tombol ikon: hanya saat label teks disembunyikan (layar sempit) */
 .icon-btn.icon-only{width:44px;height:44px;padding:0}
 .icon-btn.icon-only:hover::after,.icon-btn.icon-only:focus-visible::after{display:block}
@@ -116,7 +115,7 @@ b,strong{font-weight:600}
 .prove-link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600;font-size:.875rem;text-decoration:underline;text-underline-offset:3px}
 .prove{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:8px}
 .prove-item{display:grid;grid-template-columns:48px 1fr;gap:12px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-.prove-letter{width:48px;height:48px;border-radius:8px;display:grid;place-items:center;background:var(--head-bg);color:#fff;font-size:1.5rem;font-weight:600}
+.prove-letter{width:48px;height:48px;border-radius:8px;display:grid;place-items:center;background:var(--solid);color:var(--solid-fg);font-size:1.5rem;font-weight:600}
 .prove-body{min-width:0;display:flex;flex-direction:column;gap:8px}
 .prove-name{font-size:.875rem;font-weight:600;color:var(--accent)}
 .prove-out{margin-top:16px}
@@ -197,8 +196,8 @@ dialog.confirm .btnrow{justify-content:flex-end;padding:12px 20px;border-top:1px
 .pasal{font-size:.75rem;color:var(--muted);margin-top:12px}
 
 /* Form Generator Section */
-.form-sec-title{background:var(--head-bg);color:#fff;padding:8px 12px;border-radius:10px;font-weight:600;font-size:1rem;letter-spacing:.02em;display:flex;justify-content:space-between;align-items:center}
-.form-sec-title span{font-size:.75rem;font-weight:500;color:var(--head-muted)}
+.form-sec-title{background:var(--solid);color:var(--solid-fg);padding:8px 12px;border-radius:10px;font-weight:600;font-size:1rem;letter-spacing:.02em;display:flex;justify-content:space-between;align-items:center}
+.form-sec-title span{font-size:.75rem;font-weight:500;color:inherit;opacity:.72}
 .radio-list{display:flex;flex-direction:column;gap:8px}
 .inline-other{margin-top:4px;margin-left:24px}
 
@@ -222,7 +221,7 @@ dialog.confirm .btnrow{justify-content:flex-end;padding:12px 20px;border-top:1px
 .hol{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
 .hol button{min-height:44px;font-size:.875rem;padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 
-.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--head-bg);color:#fff;padding:12px 16px;border-radius:10px;border:1px solid var(--accent);font-size:.875rem;z-index:50;max-width:90vw;text-align:center}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--solid);color:var(--solid-fg);padding:12px 16px;border-radius:10px;border:1px solid var(--accent);font-size:.875rem;z-index:50;max-width:90vw;text-align:center}
 footer{border-top:1px solid var(--line);padding-block:24px 36px;color:var(--muted);font-size:.875rem}
 footer p+p{margin-top:8px}
 footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
@@ -254,7 +253,7 @@ footer a:hover{text-decoration:underline}
 .bottomnav a[aria-current="page"] svg{stroke:var(--accent)}
 @media (max-width:767.98px){
   nav.tabs{display:none}
-  .bottomnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--head-bg);border-top:3px solid var(--accent)}
+  .bottomnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--head-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line)}
   footer{padding-bottom:96px}
   /* Label teks disembunyikan: tombol jadi ikon persegi 44 px dengan tooltip */
   .icon-btn span{display:none}
